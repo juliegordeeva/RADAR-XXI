@@ -61,15 +61,10 @@ export function TeamGrid({
                     <p key={paragraph}>{paragraph}</p>
                   ))}
               </div>
-              {variant === "home" && member.homeLink && (
+              {member.portfolioLink && (
                 <p className="mt-3">
-                  <a
-                    href={loc(member.homeLink.href, locale)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-link"
-                  >
-                    {loc(member.homeLink.label, locale)} →
+                  <a className="text-link" href={assetPath(loc(member.portfolioLink.href, locale))}>
+                    {loc(member.portfolioLink.label, locale)} <span aria-hidden="true">→</span>
                   </a>
                 </p>
               )}

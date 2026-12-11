@@ -102,6 +102,13 @@ export default async function AboutPage({
                       <p key={paragraph}>{paragraph}</p>
                     ))}
                 </div>
+                {member.portfolioLink && (
+                  <p className="mt-3">
+                    <a className="text-link" href={assetPath(loc(member.portfolioLink.href, locale))}>
+                      {loc(member.portfolioLink.label, locale)} <span aria-hidden="true">→</span>
+                    </a>
+                  </p>
+                )}
               </div>
             </article>
           ))}
