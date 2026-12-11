@@ -5,11 +5,13 @@ import { Button } from "@/components/ui/Button";
 import { EditorialHero } from "@/components/sections/EditorialHero";
 import { BrandArt } from "@/components/ui/BrandArt";
 import { Section } from "@/components/ui/Section";
+import { AnchoredDetails } from "@/components/ui/AnchoredDetails";
 import { BusinessForm } from "@/components/forms/BusinessForm";
 import { b2bHub } from "@/content/b2b";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale } from "@/lib/i18n";
 import { loc } from "@/lib/age";
+import { assetPath } from "@/lib/asset";
 import { localePath } from "@/lib/locale-path";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -64,17 +66,11 @@ export default async function BusinessPage({
               image: "scenes/office-day",
             },
             {
-              title: { ru: "Спортивные приключения", en: "Sports adventures" },
-              text: {
-                ru: "Корпоративное событие для сотрудников с детьми в парках и усадьбах Москвы. Программу и организационные условия обсудим под вашу задачу.",
-                en: "A corporate event for employees and their children in Moscow’s parks and estates. Discuss the programme and arrangements for your event.",
-              },
-              cta: {
-                ru: "Выбрать спортивный формат",
-                en: "Explore sports adventures",
-              },
+              title: b2bHub.sportsTitle,
+              text: b2bHub.sportsText,
+              cta: b2bHub.sportsCta,
               path: "sportivnye-priklyucheniya",
-              image: "scenes/family-walk",
+              image: "scenes/family-map",
             },
           ].map((item, i) => (
             <article
@@ -95,19 +91,22 @@ export default async function BusinessPage({
             </article>
           ))}
         </div>
-        <div className="mt-10 flex flex-wrap gap-6">
-          <Link
-            className="text-link"
-            href={localePath(locale, "/dlya-biznesa/family-hikes")}
-          >
-            {locale === "ru" ? "Семейные походы" : "Family hikes"} →
-          </Link>
-          <Link
-            className="text-link"
-            href={localePath(locale, "/dlya-biznesa/ezhednevnik")}
-          >
-            {locale === "ru" ? "Корпоративный ежедневник" : "Corporate diary"} →
-          </Link>
+        <div className="mt-12">
+          <p className="editorial-label">{loc(b2bHub.otherOffers, locale)}</p>
+          <div className="mt-4 flex flex-wrap gap-6">
+            <Link
+              className="text-link"
+              href={localePath(locale, "/dlya-biznesa/family-hikes")}
+            >
+              {locale === "ru" ? "Семейные походы" : "Family hikes"} →
+            </Link>
+            <Link
+              className="text-link"
+              href={localePath(locale, "/dlya-biznesa/ezhednevnik")}
+            >
+              {locale === "ru" ? "Корпоративный ежедневник" : "Corporate diary"} →
+            </Link>
+          </div>
         </div>
         <p className="mt-10 max-w-[65ch] material-summary">
           {loc(b2bHub.boundary, locale)}{" "}
@@ -129,6 +128,41 @@ export default async function BusinessPage({
             <p>{dict.redesign.preparedNote}</p>
           </div>
           <BusinessForm locale={locale} dict={dict} variant="general" />
+        </div>
+        <div className="mt-10 max-w-[36rem]">
+          <AnchoredDetails
+            anchor="qr"
+            title={loc(b2bHub.qrTitle, locale)}
+          >
+            <div className="mt-6 space-y-4">
+              <div className="max-w-[min(100%,22rem)] bg-white p-4">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={assetPath("/qr/RADAR_KIDS_QR.svg")}
+                  alt={loc(b2bHub.qrTitle, locale)}
+                  width={820}
+                  height={820}
+                  className="aspect-square w-full"
+                />
+              </div>
+              <p>
+                <Link
+                  href={localePath(locale, "/dlya-biznesa")}
+                  className="text-link"
+                >
+                  {loc(b2bHub.qrPrograms, locale)} →
+                </Link>
+              </p>
+              <p>
+                <a
+                  href={assetPath("/events/RADAR_KIDS_Vizitka.html")}
+                  className="text-link"
+                >
+                  {loc(b2bHub.qrCard, locale)} →
+                </a>
+              </p>
+            </div>
+          </AnchoredDetails>
         </div>
       </Section>
     </>

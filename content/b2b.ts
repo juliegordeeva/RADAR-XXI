@@ -13,25 +13,47 @@ export const b2bHub = {
     "Family programmes for companies, where children and parents take part together",
   ),
   subtitle: locPair(
-    "Офисные и спортивные приключения для сотрудников и их детей. Офисное событие адаптируем под компанию; семейный спортивный день обсуждаем для парков и усадеб Москвы.",
-    "Office and sports adventures for employees and their children. We adapt the workplace event to your company and discuss family sports days in Moscow’s parks and estates.",
+    "Пригласите детей сотрудников в офис, чтобы показать, как работает ваша компания. Или соберите коллег вместе с семьями на спортивный день в московском парке или усадьбе.",
+    "Invite employees’ children to the office to see how your company works. Or gather colleagues and their families for a sports day in a Moscow park or estate.",
   ),
-  cta: locPair("Запросить программу", "Request a programme"),
+  cta: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
   ctaOffice: locPair(
     "Запросить программу и расчёт",
     "Request an Office Day proposal",
   ),
-  officeTitle: locPair(
-    "Office Day Офисные приключения",
-    "Office Day: office adventures",
-  ),
+  officeTitle: locPair("Офисные приключения", "Office adventures"),
   officeText: locPair(
-    "Дети сотрудников знакомятся с офисом, профессиями и работой родителей через квест, деловую игру и задания, адаптированные под бизнес компании.",
-    "Employees’ children get to know the office, the jobs and their parents’ work through a quest, a business game and tasks adapted to the company’s business.",
+    "Дети проходят с наставниками квест по отделам, а затем решают игровую задачу из жизни вашей компании. В финале они показывают свои идеи родителям.",
+    "With mentors, children complete a quest through the departments and then solve a play task from your company’s work. At the finale they present their ideas to their parents.",
   ),
   officeCta: locPair(
-    "Запросить программу и расчёт",
-    "Request an Office Day proposal",
+    "Как проходит офисный день",
+    "How the office day runs",
+  ),
+  sportsTitle: locPair("Спортивные приключения", "Sports adventures"),
+  sportsText: locPair(
+    "Взрослые и дети собираются в команды в парке или усадьбе Москвы. Один из вариантов — квест с ориентированием. Семьи ищут контрольные точки по карте и выполняют задания на месте.",
+    "Adults and children form teams in a Moscow park or estate. One option is an orienteering quest: families find checkpoints on a map and complete tasks on site.",
+  ),
+  sportsCta: locPair(
+    "Как проходит спортивный день",
+    "How the sports day runs",
+  ),
+  otherOffers: locPair(
+    "Другие предложения для компаний",
+    "Other offers for companies",
+  ),
+  qrTitle: locPair(
+    "Показать QR-код на мероприятии",
+    "Show the QR code at an event",
+  ),
+  qrPrograms: locPair("Открыть обе программы", "Open both programmes"),
+  qrCard: locPair(
+    "Открыть визитку для показа",
+    "Open the display card",
   ),
   hikesTitle: locPair(
     "Корпоративные семейные походы",
@@ -55,7 +77,10 @@ export const b2bHub = {
     "RADAR KIDS проводит семейные маршруты для сотрудников вместе с детьми. RADAR Experience работает со взрослыми корпоративными командами и экстремальными активностями.",
     "RADAR KIDS runs family routes for employees together with children. RADAR Experience works with adult corporate teams and extreme activities.",
   ),
-  formTitle: locPair("Запросить программу", "Request a programme"),
+  formTitle: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
 };
 
 export const officeDay = {
@@ -79,6 +104,37 @@ export const officeDay = {
     "A family-focused event that helps children explore their parents’ workplace and gives employees a shared experience with their families.",
   ),
   dayTitle: locPair("Как проходит день", "How the day runs"),
+  hrTitle: locPair("Условия для заказчика", "What HR usually asks"),
+  hrFaqs: [
+    {
+      q: locPair("Для какого возраста?", "What ages is it for?"),
+      a: locPair(
+        "Программа рассчитана на детей 5–16 лет. Для младших готовим квест по офису. Ребята постарше пробуют себя в деловой игре и решают задачи, связанные с работой компании.",
+        "The programme is for children aged 5–16. For younger children we prepare an office quest. Older children try a business game and tasks linked to the company’s work.",
+      ),
+    },
+    {
+      q: locPair("Сколько времени заложить?", "How much time should we plan?"),
+      a: locPair(
+        "Можно выбрать полдня или полный день. Расписание составим вместе с вами с учётом возраста детей и работы офиса.",
+        "You can choose a half-day or a full day. We will set the timetable with you, taking the children’s ages and office hours into account.",
+      ),
+    },
+    {
+      q: locPair("Когда участвуют родители?", "When do parents take part?"),
+      a: locPair(
+        "Во время квеста детей сопровождают наставники. Родителей можно пригласить на финал, чтобы дети показали им свои идеи. Время их участия согласуем заранее.",
+        "Mentors accompany the children during the quest. Parents can be invited to the finale so the children can present their ideas. We agree their time in advance.",
+      ),
+    },
+    {
+      q: locPair("Сколько стоит?", "What does it cost?"),
+      a: locPair(
+        "От 15 000 ₽ за ребёнка. Итоговую стоимость рассчитаем по составу группы и программе дня.",
+        "From RUB 15,000 per child. We calculate the final quote from the group and the day’s programme.",
+      ),
+    },
+  ],
   steps: [
     {
       title: locPair("Встреча и старт", "Welcome and start"),
@@ -226,17 +282,62 @@ export const officeDay = {
   },
   priceItems: {
     ru: [
-      "От 15 000 ₽ за ребёнка. Точный расчёт — после брифа.",
-      "Варианты активности: интерактивная экскурсия по офису, деловая игра или викторина, спортивные и семейные старты. Состав согласуем по брифу.",
-      "Фото и видео — опция по отдельному согласованию.",
+      "Спортивные старты в офисе — дополнительная часть офисного дня. Самостоятельная выездная программа проходит в парке или усадьбе.",
+      "Фото и видео остаются отдельной опцией.",
     ],
     en: [
-      "Russia: Moscow and Russia’s Central Federal District; other cities by arrangement. From RUB 15,000 per child, with the final quote provided after a brief.",
-      "For the UAE, programme delivery, pricing and terms are discussed individually after a brief.",
-      "Activity options include an interactive office tour, a business game or quiz, and sports and family activities. The programme is agreed after a brief.",
-      "Photo and video coverage is an option by separate agreement.",
+      "Sports starts at the office are an extra part of the office day. A standalone outing takes place in a park or estate.",
+      "Photo and video remain a separate option.",
+      "Russia: Moscow and the Central Federal District; other cities by arrangement. For the UAE, delivery, pricing and terms are discussed after a brief.",
     ],
   },
+};
+
+export const sportsDay = {
+  title: locPair("Спортивные приключения", "Sports adventures"),
+  subtitle: locPair(
+    "Сотрудники и их дети проводят спортивный день в парке или усадьбе Москвы. Взрослые и дети идут в командах, ищут точки по карте и выполняют задания на месте.",
+    "Employees and their children spend a sports day in a Moscow park or estate. Adults and children go in teams, find points on a map and complete tasks on site.",
+  ),
+  howTitle: locPair(
+    "Как может пройти спортивный день",
+    "How a sports day can run",
+  ),
+  steps: [
+    {
+      title: locPair("Встречаемся в парке", "We meet in the park"),
+      text: locPair(
+        "Сотрудники и их дети собираются в команды. Ведущий объясняет, как читать карту и где найти первую точку.",
+        "Employees and their children form teams. The host explains how to read the map and where to find the first point.",
+      ),
+    },
+    {
+      title: locPair("Проходим квест", "We complete the quest"),
+      text: locPair(
+        "Семья ищет следующую точку и выполняет задание. В программу можно включить полосу препятствий для желающих.",
+        "The family finds the next point and completes a task. An obstacle course for those who want it can be part of the programme.",
+      ),
+    },
+    {
+      title: locPair("Собираемся на финал", "We gather for the finale"),
+      text: locPair(
+        "Команды встречаются на награждении. Для группы можно организовать обед, перекус и горячий чай.",
+        "Teams meet for the awards. Lunch, a snack and hot tea can be arranged for the group.",
+      ),
+    },
+  ],
+  quoteNote: locPair(
+    "Для расчёта учитываем площадку, число взрослых и детей, возраст детей и выбранные задания.",
+    "The quote takes into account the venue, the number of adults and children, the children’s ages and the chosen tasks.",
+  ),
+  formTitle: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
+  ctaHint: locPair(
+    "Напишите, из какой вы компании, когда хотите провести спортивный день и сколько примерно будет взрослых и детей. Укажите возраст детей. Если дата или состав группы ещё уточняются, можно обратиться уже сейчас.",
+    "Tell us your company, when you would like the sports day, and roughly how many adults and children will take part. Include the children’s ages. If the date or group is still being confirmed, you can write now.",
+  ),
 };
 
 export const familyHikes = {

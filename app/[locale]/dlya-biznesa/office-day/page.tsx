@@ -67,7 +67,7 @@ export default async function OfficeDayPage({
               <BrandArt
                 name={
                   [
-                    "scenes/family-walk",
+                    "scenes/office-day",
                     "scenes/office-day",
                     "age/age-10-12",
                     "age/age-7-9",
@@ -77,14 +77,16 @@ export default async function OfficeDayPage({
             </article>
           ))}
         </div>
+        <h2 className="section-heading mt-12">{loc(officeDay.hrTitle, locale)}</h2>
+        <dl className="mt-8 grid gap-8 md:grid-cols-2">
+          {officeDay.hrFaqs.map((item) => (
+            <div key={item.q.ru} className="border-t border-teal pt-4">
+              <dt className="font-heading text-[20px]">{loc(item.q, locale)}</dt>
+              <dd className="mt-2">{loc(item.a, locale)}</dd>
+            </div>
+          ))}
+        </dl>
       </Section>
-      <StorySection
-        title={loc(officeDay.taskTitle, locale)}
-        image="scenes/family-table"
-      >
-        <p>{loc(officeDay.intro, locale)}</p>
-        <p>{loc(officeDay.task, locale)}</p>
-      </StorySection>
       <StorySection
         title={loc(officeDay.adaptTitle, locale)}
         image="scenes/father-work"

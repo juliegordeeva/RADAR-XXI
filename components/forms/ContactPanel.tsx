@@ -5,10 +5,12 @@ export function ContactPanel({
   locale,
   kind,
   context,
+  note,
 }: {
   locale: Locale;
   kind: ContactKind;
   context: string;
+  note?: string;
 }) {
   const route = contactRoute(kind, context);
   const ru = locale === "ru";
@@ -32,9 +34,10 @@ export function ContactPanel({
       <p className="font-bold">{context}</p>
       {kind === "corporate" && (
         <p>
-          {ru
-            ? "Для расчёта укажите компанию, город, желаемую дату, количество и возраст детей. Если что-то ещё неизвестно, так и напишите."
-            : "For a quote, include your company, city, preferred date, number of children and their ages. You can leave undecided details open."}
+          {note ??
+            (ru
+              ? "Для расчёта укажите компанию, город, желаемую дату, количество и возраст детей. Если что-то ещё неизвестно, так и напишите."
+              : "For a quote, include your company, city, preferred date, number of children and their ages. You can leave undecided details open.")}
         </p>
       )}
       <Button href={route.href}>{label} ↗</Button>
