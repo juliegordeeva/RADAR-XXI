@@ -21,8 +21,8 @@ export const team: TeamMember[] = [
   {
     id: "julia",
     homeBio: {
-      ru: "Юлия Гордеева 20+ лет руководит международными программами обучения руководителей, всё это время работает с руководителями от Перу до Японии через Дальний Восток.",
-      en: "Julia Gordeeva has led international leadership programmes for 20+ years, working with leaders from Peru to Japan via the Far East.",
+      ru: "20 лет руководит международными программами обучения руководителей. Всё это время работает с руководителями от Перу до Японии через Дальний Восток.",
+      en: "Has led international leadership programmes for 20 years. Throughout that time she has worked with leaders from Peru to Japan via the Far East.",
     },
     homeLink: {
       href: {
