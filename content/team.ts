@@ -11,14 +11,28 @@ export type TeamMember = {
   aboutBio?: Localized;
   photo: string | null;
   photoAlt: Localized;
+  homeLink?: {
+    href: Localized;
+    label: Localized;
+  };
 };
 
 export const team: TeamMember[] = [
   {
     id: "julia",
     homeBio: {
-      ru: "Основатель группы RADAR EXEC. С 2010 по 2022 год руководила международными корпоративными программами обучения IBS Plekhanov.",
-      en: "Founder of the RADAR EXEC group. Led international corporate training programmes at IBS Plekhanov from 2010 to 2022.",
+      ru: "Юлия Гордеева 20+ лет руководит международными программами обучения руководителей, всё это время работает с руководителями от Перу до Японии через Дальний Восток.",
+      en: "Julia Gordeeva has led international leadership programmes for 20+ years, working with leaders from Peru to Japan via the Far East.",
+    },
+    homeLink: {
+      href: {
+        ru: "https://gordeeva.radarexec.ru",
+        en: "https://www.linkedin.com/in/radarexec",
+      },
+      label: {
+        ru: "Портфолио Юлии Гордеевой",
+        en: "LinkedIn",
+      },
     },
     name: { ru: "Юлия Гордеева", en: "Julia Gordeeva" },
     role: {
