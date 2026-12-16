@@ -13,57 +13,128 @@ export const b2bHub = {
     "Family programmes for companies, where children and parents take part together",
   ),
   subtitle: locPair(
-    "Создаём детские дни в офисе и семейные походы для сотрудников. Берём на себя сценарий, адаптацию под компанию, организацию и сопровождение.",
-    "We run children’s office days and family hikes for employees. We take the script, the adaptation to the company, the organisation and the support.",
+    "Пригласите детей сотрудников в офис, чтобы показать, как работает ваша компания. Или соберите коллег вместе с семьями на спортивный день в московском парке или усадьбе.",
+    "Invite employees’ children to the office to see how your company works. Or gather colleagues and their families for a sports day in a Moscow park or estate.",
   ),
-  cta: locPair("Запросить программу", "Request a programme"),
-  ctaOffice: locPair("Посмотреть Office Day", "See Office Day"),
-  officeTitle: locPair("Office Day Офисные приключения", "Office Day: office adventures"),
+  cta: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
+  ctaOffice: locPair(
+    "Запросить программу и расчёт",
+    "Request an Office Day proposal",
+  ),
+  officeTitle: locPair("Офисные приключения", "Office adventures"),
   officeText: locPair(
-    "Дети сотрудников знакомятся с офисом, профессиями и работой родителей через квест, деловую игру и задания, адаптированные под бизнес компании.",
-    "Employees’ children get to know the office, the jobs and their parents’ work through a quest, a business game and tasks adapted to the company’s business.",
+    "Дети проходят с наставниками квест по отделам, а затем решают игровую задачу из жизни вашей компании. В финале они показывают свои идеи родителям.",
+    "With mentors, children complete a quest through the departments and then solve a play task from your company’s work. At the finale they present their ideas to their parents.",
   ),
-  officeCta: locPair("Обсудить детский день в офисе", "Talk about a children’s day in the office"),
-  hikesTitle: locPair("Корпоративные семейные походы", "Corporate family hikes"),
+  officeCta: locPair(
+    "Как проходит офисный день",
+    "How the office day runs",
+  ),
+  sportsTitle: locPair("Спортивные приключения", "Sports adventures"),
+  sportsText: locPair(
+    "Взрослые и дети собираются в команды в парке или усадьбе Москвы. Один из вариантов — квест с ориентированием. Семьи ищут контрольные точки по карте и выполняют задания на месте.",
+    "Adults and children form teams in a Moscow park or estate. One option is an orienteering quest: families find checkpoints on a map and complete tasks on site.",
+  ),
+  sportsCta: locPair(
+    "Как проходит спортивный день",
+    "How the sports day runs",
+  ),
+  otherOffers: locPair(
+    "Другие предложения для компаний",
+    "Other offers for companies",
+  ),
+  qrTitle: locPair(
+    "Показать QR-код на мероприятии",
+    "Show the QR code at an event",
+  ),
+  qrPrograms: locPair("Открыть обе программы", "Open both programmes"),
+  qrCard: locPair(
+    "Открыть визитку для показа",
+    "Open the display card",
+  ),
+  hikesTitle: locPair(
+    "Корпоративные семейные походы",
+    "Corporate family hikes",
+  ),
   hikesText: locPair(
     "Организованный выезд для сотрудников с детьми: доступный маршрут, семейные задания, сопровождение и общий опыт, в котором родители и дети действуют вместе.",
     "An organised trip for employees with children: an accessible route, family tasks, support, and a shared experience where parents and children act together.",
   ),
   hikesCta: locPair("Запросить формат похода", "Request a hike format"),
-  diaryTitle: locPair("Ежедневник «Три роли / одна жизнь»", "Diary “Three roles / one life”"),
-  diaryText: locPair(
-    "Корпоративный подарок: дневник баланса для тех, кто ведёт проекты, бизнес и семейную жизнь. Первый тираж — только под заказ компании.",
-    "A corporate gift: a balance diary for people who run projects, a business and family life. The first print run is made only to a company order.",
+  diaryTitle: locPair(
+    "Ежедневник Три роли / одна жизнь",
+    "Diary Three roles / one life",
   ),
-  diaryCta: locPair("Запросить корпоративный тираж", "Request a corporate print run"),
+  diaryText: locPair(
+    "Концепция корпоративного подарка: дневник для рабочих задач, семейных дел и собственных планов. Оставьте заявку на материал.",
+    "A corporate gift concept: a diary for work tasks, family responsibilities and personal plans. Enquire about this material.",
+  ),
+  diaryCta: locPair("Оставить заявку на ежедневник", "Enquire about the diary"),
   boundary: locPair(
     "RADAR KIDS проводит семейные маршруты для сотрудников вместе с детьми. RADAR Experience работает со взрослыми корпоративными командами и экстремальными активностями.",
     "RADAR KIDS runs family routes for employees together with children. RADAR Experience works with adult corporate teams and extreme activities.",
   ),
-  formTitle: locPair("Запросить программу", "Request a programme"),
+  formTitle: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
 };
 
 export const officeDay = {
-  title: locPair("Офисные приключения", "Office adventures"),
+  title: locPair("Офисные приключения", "Office Day"),
   subtitle: locPair(
-    "Детский день в офисе, адаптированный под бизнес, ценности и пространство компании.",
-    "A children’s day in the office, adapted to the company’s business, values and space.",
+    "День детей сотрудников в офисе: квест, деловая игра и знакомство с работой родителей. Программу разрабатываем под вашу компанию.",
+    "A day at the office for employees’ children: a workplace quest, a business game and a chance to discover what their parents do. We adapt the programme to your company, venue and participants.",
   ),
   intro: locPair(
-    "Для ребёнка работа родителей часто остаётся абстрактным местом, которое каждый день забирает маму или папу. Office Day превращает офис в понятное и дружелюбное пространство. Дети видят, где работают родители, знакомятся со спецификой компании и через игру понимают, какой вклад делает их семья.",
-    "For a child, the parents’ work is often an abstract place that takes mum or dad away every day. Office Day turns the office into a place they can understand. Children see where their parents work, get to know the company, and through play they see what their family contributes.",
+    "На Office Day дети знакомятся с офисом, работой родителей и задачами компании через квест и деловую игру. Москва и ЦФО. Другие города — по отдельному запросу.",
+    "Children explore their parents’ workplace through a quest and a business game adapted to the company, venue and participants.",
   ),
-  cta: locPair("Запросить программу Office Day", "Request the Office Day programme"),
+  cta: locPair("Запросить программу и расчёт", "Request a programme and quote"),
   ctaHint: locPair(
-    "Расскажите о компании, городе, предполагаемой дате и возрасте детей. Мы предложим структуру программы и список данных для расчёта.",
-    "Tell us about the company, the city, the likely date and the children’s ages. We will propose a programme structure and the data we need for a quote.",
+    "Расскажите о компании, городе, дате, количестве и возрасте детей. Команда уточнит задачу и подготовит предложение по программе и стоимости.",
+    "Tell us about your company, location, preferred date, number of children and age groups. We will discuss the brief and prepare a proposal.",
   ),
   taskTitle: locPair("Задача программы", "What the programme is for"),
   task: locPair(
-    "Познакомить детей сотрудников с работой компании в доступной игровой форме, укрепить связь семьи с корпоративной жизнью и создать содержательный семейный формат для сотрудников. Программа поддерживает внутренние коммуникации и HR-бренд.",
-    "To introduce employees’ children to the company’s work in a form they can play, to strengthen the family’s link with company life, and to give employees a family format with substance. The programme supports internal communications and the employer brand.",
+    "Дети знакомятся с местом работы родителей. Через задания и игру узнают, чем занимается компания и какой вклад в её работу вносит мама или папа.",
+    "A family-focused event that helps children explore their parents’ workplace and gives employees a shared experience with their families.",
   ),
   dayTitle: locPair("Как проходит день", "How the day runs"),
+  hrTitle: locPair("Условия для заказчика", "What HR usually asks"),
+  hrFaqs: [
+    {
+      q: locPair("Для какого возраста?", "What ages is it for?"),
+      a: locPair(
+        "Программа рассчитана на детей 5–16 лет. Для младших готовим квест по офису. Ребята постарше пробуют себя в деловой игре и решают задачи, связанные с работой компании.",
+        "The programme is for children aged 5–16. For younger children we prepare an office quest. Older children try a business game and tasks linked to the company’s work.",
+      ),
+    },
+    {
+      q: locPair("Сколько времени заложить?", "How much time should we plan?"),
+      a: locPair(
+        "Можно выбрать полдня или полный день. Расписание составим вместе с вами с учётом возраста детей и работы офиса.",
+        "You can choose a half-day or a full day. We will set the timetable with you, taking the children’s ages and office hours into account.",
+      ),
+    },
+    {
+      q: locPair("Когда участвуют родители?", "When do parents take part?"),
+      a: locPair(
+        "Во время квеста детей сопровождают наставники. Родителей можно пригласить на финал, чтобы дети показали им свои идеи. Время их участия согласуем заранее.",
+        "Mentors accompany the children during the quest. Parents can be invited to the finale so the children can present their ideas. We agree their time in advance.",
+      ),
+    },
+    {
+      q: locPair("Сколько стоит?", "What does it cost?"),
+      a: locPair(
+        "От 15 000 ₽ за ребёнка. Итоговую стоимость рассчитаем по составу группы и программе дня.",
+        "From RUB 15,000 per child. We calculate the final quote from the group and the day’s programme.",
+      ),
+    },
+  ],
   steps: [
     {
       title: locPair("Встреча и старт", "Welcome and start"),
@@ -129,7 +200,10 @@ export const officeDay = {
   ),
   orgTitle: locPair("Организация под ключ", "Turnkey organisation"),
   orgItems: [
-    locPair("регистрация и сопровождение детей", "registration and support for the children"),
+    locPair(
+      "регистрация и сопровождение детей",
+      "registration and support for the children",
+    ),
     locPair("игровые материалы и брендирование", "play materials and branding"),
     locPair(
       "наставники для небольших групп (ориентир 6–8 детей; финальный состав групп зависит от возраста и условий площадки)",
@@ -137,51 +211,133 @@ export const officeDay = {
     ),
     locPair("контроль перемещения и доступа", "movement and access control"),
     locPair("учёт требований площадки", "the site’s requirements"),
-    locPair("питание и питьевой режим по согласованному меню", "food and drinks from an agreed menu"),
-    locPair("реквизит, канцелярия, дипломы и подарки", "props, stationery, diplomas and gifts"),
-    locPair("фото и видео как дополнительная опция", "photo and video as an extra option"),
+    locPair(
+      "питание и питьевой режим по согласованному меню",
+      "food and drinks from an agreed menu",
+    ),
+    locPair(
+      "реквизит, канцелярия, дипломы и подарки",
+      "props, stationery, diplomas and gifts",
+    ),
+    locPair(
+      "фото и видео как дополнительная опция",
+      "photo and video as an extra option",
+    ),
   ],
   valueTitle: locPair("Для компании", "For the company"),
   valueItems: [
-    locPair("содержательное семейное событие", "a family event with substance"),
+    locPair(
+      "Семейное событие для сотрудников и их детей.",
+      "A family event for employees and their children.",
+    ),
     locPair(
       "знакомство детей с профессиями и бизнесом родителей",
       "children meeting their parents’ jobs and business",
     ),
-    locPair("материал для внутренних коммуникаций", "material for internal communications"),
-    locPair("поддержка HR-бренда", "support for the employer brand"),
+    locPair(
+      "По согласованию готовим материалы для внутренних коммуникаций.",
+      "By agreement, we prepare materials for internal communications.",
+    ),
+    locPair(
+      "Содержание программы связываем с бизнесом и ценностями компании.",
+      "For companies exploring the social side of ESG, Office Day offers a family-focused programme centred on employees and their children.",
+    ),
     locPair(
       "единый подрядчик для сценария и организации",
       "one contractor for the script and the organisation",
     ),
   ],
-  formTitle: locPair("Запросить программу Office Day", "Request the Office Day programme"),
-  expertTitle: locPair("Над этой программой работает команда", "The team on this programme"),
-  teamItems: [
-    locPair("кандидат педагогических наук", "candidate of pedagogical sciences"),
-    locPair("методист корпоративных систем обучения", "methodologist of corporate learning systems"),
-    locPair("КМС", "Candidate Master of Sport"),
-    locPair("преподаватель физической культуры", "physical education teacher"),
-    locPair("организационный психолог", "organisational psychologist"),
-    locPair(
-      "сертифицированный коуч корпоративных команд",
-      "certified coach of corporate teams",
-    ),
+  formTitle: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
+  team: {
+    ru: {
+      title: "Корпоративная команда",
+      caption: "Руководство проектов Офисные приключения",
+      intro:
+        "Программу разрабатывает команда с 20-летним опытом в международном бизнес-образовании и корпоративном обучении.",
+      qualifications: [
+        "Кандидат педагогических наук.",
+        "Методист корпоративных систем обучения.",
+        "КМС.",
+        "Организационный психолог.",
+        "Сертифицированный коуч корпоративных команд.",
+      ],
+    },
+    en: {
+      title: "The team on this programme",
+      caption: null,
+      intro:
+        "The programme is developed by a team with experience in corporate education, programme design and group facilitation.",
+      qualifications: [
+        "candidate of pedagogical sciences",
+        "methodologist of corporate learning systems",
+        "Candidate Master of Sport",
+        "physical education teacher",
+        "organisational psychologist",
+        "certified coach of corporate teams",
+      ],
+    },
+  },
+  priceItems: {
+    ru: [
+      "Спортивные старты в офисе — дополнительная часть офисного дня. Самостоятельная выездная программа проходит в парке или усадьбе.",
+      "Фото и видео остаются отдельной опцией.",
+    ],
+    en: [
+      "Sports starts at the office are an extra part of the office day. A standalone outing takes place in a park or estate.",
+      "Photo and video remain a separate option.",
+      "Russia: Moscow and the Central Federal District; other cities by arrangement. For the UAE, delivery, pricing and terms are discussed after a brief.",
+    ],
+  },
+};
+
+export const sportsDay = {
+  title: locPair("Спортивные приключения", "Sports adventures"),
+  subtitle: locPair(
+    "Сотрудники и их дети проводят спортивный день в парке или усадьбе Москвы. Взрослые и дети идут в командах, ищут точки по карте и выполняют задания на месте.",
+    "Employees and their children spend a sports day in a Moscow park or estate. Adults and children go in teams, find points on a map and complete tasks on site.",
+  ),
+  howTitle: locPair(
+    "Как может пройти спортивный день",
+    "How a sports day can run",
+  ),
+  steps: [
+    {
+      title: locPair("Встречаемся в парке", "We meet in the park"),
+      text: locPair(
+        "Сотрудники и их дети собираются в команды. Ведущий объясняет, как читать карту и где найти первую точку.",
+        "Employees and their children form teams. The host explains how to read the map and where to find the first point.",
+      ),
+    },
+    {
+      title: locPair("Проходим квест", "We complete the quest"),
+      text: locPair(
+        "Семья ищет следующую точку и выполняет задание. В программу можно включить полосу препятствий для желающих.",
+        "The family finds the next point and completes a task. An obstacle course for those who want it can be part of the programme.",
+      ),
+    },
+    {
+      title: locPair("Собираемся на финал", "We gather for the finale"),
+      text: locPair(
+        "Команды встречаются на награждении. Для группы можно организовать обед, перекус и горячий чай.",
+        "Teams meet for the awards. Lunch, a snack and hot tea can be arranged for the group.",
+      ),
+    },
   ],
-  priceItems: [
-    locPair(
-      "Базовый формат (25 детей — интерактивная экскурсия по офису, обед, бизнес-игра/викторина, спортивные старты) — 300 000 ₽",
-      "Basic format (25 children — an interactive office tour, lunch, a business game or quiz, sports starts) — 300,000 ₽",
-    ),
-    locPair(
-      "Расширенный формат (день + спортивные старты + семейные старты вечером) — 500 000 ₽",
-      "Extended format (the day + sports starts + family starts in the evening) — 500,000 ₽",
-    ),
-    locPair(
-      "Медиапакет — дополнительная опция к любому формату, +500 000 ₽",
-      "Media pack — an extra option on any format, +500,000 ₽",
-    ),
-  ],
+  quoteNote: locPair(
+    "Для расчёта учитываем площадку, число взрослых и детей, возраст детей и выбранные задания.",
+    "The quote takes into account the venue, the number of adults and children, the children’s ages and the chosen tasks.",
+  ),
+  formTitle: locPair(
+    "Запросить программу и расчёт",
+    "Request a programme and quote",
+  ),
+  ctaHint: locPair(
+    "Напишите, из какой вы компании, когда хотите провести спортивный день и сколько примерно будет взрослых и детей. Укажите возраст детей. Если дата или состав группы ещё уточняются, можно обратиться уже сейчас.",
+    "Tell us your company, when you would like the sports day, and roughly how many adults and children will take part. Include the children’s ages. If the date or group is still being confirmed, you can write now.",
+  ),
 };
 
 export const familyHikes = {
@@ -191,10 +347,13 @@ export const familyHikes = {
     "Organised trips for employees with children, where the family walks the route and does the tasks together.",
   ),
   intro: locPair(
-    "Программа объединяет доступный маршрут, семейные и командные задания, сопровождение и общий финал. Сложность, продолжительность и сценарий подбираются после знакомства с составом группы и требованиями компании.",
+    "В программу входят доступный маршрут, семейные и командные задания, сопровождение и общий финал. Сложность, продолжительность и сценарий подбираем с учётом состава группы и требований компании.",
     "The programme combines an accessible route, family and team tasks, support and a shared finale. Difficulty, length and script are chosen after we know the group and the company’s requirements.",
   ),
-  needTitle: locPair("Что нужно, чтобы подобрать формат", "What we need to choose a format"),
+  needTitle: locPair(
+    "Что нужно, чтобы подобрать формат",
+    "What we need to choose a format",
+  ),
   needItems: [
     locPair("город или регион", "city or region"),
     locPair("предполагаемая дата", "likely date"),
@@ -202,11 +361,23 @@ export const familyHikes = {
     locPair("возраст детей", "children’s ages"),
     locPair("желаемая продолжительность", "preferred length"),
     locPair("опыт участников", "the participants’ experience"),
-    locPair("требования компании к безопасности и питанию", "the company’s safety and food requirements"),
-    locPair("необходимость транспорта, фото и видео", "whether you need transport, photo and video"),
+    locPair(
+      "требования компании к безопасности и питанию",
+      "the company’s safety and food requirements",
+    ),
+    locPair(
+      "необходимость транспорта, фото и видео",
+      "whether you need transport, photo and video",
+    ),
   ],
-  cta: locPair("Запросить формат семейного похода", "Request a family hike format"),
-  formTitle: locPair("Запросить формат семейного похода", "Request a family hike format"),
+  cta: locPair(
+    "Запросить формат семейного похода",
+    "Request a family hike format",
+  ),
+  formTitle: locPair(
+    "Запросить формат семейного похода",
+    "Request a family hike format",
+  ),
   expertTitle: locPair("Эксперт программы", "Programme expert"),
   expertName: locPair("Дарья Володина", "Daria Volodina"),
   expert: locPair(
@@ -221,33 +392,36 @@ export const familyHikes = {
 
 export const diary = {
   title: locPair(
-    "Ежедневник «Три роли / одна жизнь» — корпоративный подарок",
-    "Diary “Three roles / one life” — a corporate gift",
+    "Ежедневник Три роли / одна жизнь — корпоративный подарок",
+    "Diary Three roles / one life — a corporate gift",
   ),
   subtitle: locPair(
-    "Практическое руководство и дневник баланса для тех, кто управляет проектами, бизнесом и семейным теплом.",
-    "A practical guide and a balance diary for people who run projects, a business and family life.",
+    "Практическое руководство и дневник для тех, кто совмещает работу, семейные дела и собственные планы.",
+    "A practical guide and diary for people combining work, family responsibilities and their own plans.",
   ),
   intro: locPair(
     "Три автора — три роли: Юлия Гордеева (бизнес-планирование), Елизавета Сарычева (устойчивость и самочувствие), Мария Громова (управление проектами для детей). 365 дней, разворот на день: рабочий штаб слева, домашний круг справа.",
     "Three authors — three roles: Julia Gordeeva (business planning), Elizabeth Sarycheva (resilience and well-being), Maria Gromova (project work for children). 365 days, one spread a day: the work desk on the left, the home circle on the right.",
   ),
   printNote: locPair(
-    "Первый тираж выпускается только под корпоративный заказ. Печать и дистрибуция в розницу пока не организованы.",
-    "The first print run is made only to a corporate order. Retail print and distribution are not set up yet.",
+    "Оставьте заявку на материал. Концепцию первого корпоративного выпуска обсуждаем с компаниями; приём заказов и оплата пока не открыты.",
+    "Enquire about this material. We can discuss the concept of a first corporate edition; orders and payment are not open yet.",
   ),
   priceNote: locPair(
     "[TODO: цена и минимальный тираж]",
     "[TODO: price and minimum print run]",
   ),
-  cta: locPair("Запросить корпоративный тираж", "Request a corporate print run"),
-  formTitle: locPair("Запросить корпоративный тираж", "Request a corporate print run"),
+  cta: locPair("Оставить заявку на ежедневник", "Enquire about the diary"),
+  formTitle: locPair(
+    "Оставить заявку на ежедневник",
+    "Enquire about the diary",
+  ),
   expertTitle: locPair(
     "Автор блока управления проектами для детей",
     "Author of the children’s project block",
   ),
   expert: locPair(
-    "Мария Громова. Эксперт управления проектами для детей. 20 лет в госсекторе и консалтинге, 14 лет на руководящих постах в федеральном министерстве. Автор методики «Учимся побеждать» и блока управления проектами в ежедневнике.",
-    "Maria Gromova. Expert in project work for children. 20 years in the public sector and consulting, 14 years in senior roles in a federal ministry. Author of the “Learning to win” method and of the project block in the diary.",
+    "Мария Громова. Эксперт управления проектами для детей. 20 лет в госсекторе и консалтинге, 14 лет на руководящих постах в федеральном министерстве. Автор Учимся побеждать и блока управления проектами в ежедневнике.",
+    "Maria Gromova. Expert in project work for children. 20 years in the public sector and consulting, 14 years in senior roles in a federal ministry. Author of Learning to win and of the project block in the diary.",
   ),
 };

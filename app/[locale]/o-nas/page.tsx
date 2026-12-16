@@ -67,9 +67,14 @@ export default async function AboutPage({
                   src={assetPath(
                     `/images/radar/team/${member.photo?.split("/").pop()}`,
                   )}
-                  alt={loc(member.photoAlt, locale)}
-                  width={member.id === "julia" ? 900 : 500}
-                  height={member.id === "julia" ? 1200 : 500}
+                  alt={loc(
+                    locale === "en"
+                      ? member.aboutRole || member.role
+                      : member.photoAlt,
+                    locale,
+                  )}
+                  width={900}
+                  height={1200}
                   sizes="(max-width:767px) 100vw, 500px"
                 />
               </figure>
@@ -77,10 +82,33 @@ export default async function AboutPage({
                 <p className="editorial-label">
                   {loc(member.aboutRole || member.role, locale)}
                 </p>
-                <h2 className="section-heading">{loc(member.name, locale)}</h2>
-                <p className="max-w-[55ch]">
-                  {loc(member.aboutBio || member.bio, locale)}
-                </p>
+                <h2 className="section-heading">
+                  {loc(
+                    locale === "en"
+                      ? member.aboutRole || member.role
+                      : member.name,
+                    locale,
+                  )}
+                </h2>
+                <div className="max-w-[55ch] space-y-4">
+                  {loc(
+                    locale === "en"
+                      ? member.bio
+                      : member.aboutBio || member.bio,
+                    locale,
+                  )
+                    .split("\n\n")
+                    .map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                </div>
+                {member.portfolioLink && (
+                  <p className="mt-3">
+                    <a className="text-link" href={assetPath(loc(member.portfolioLink.href, locale))}>
+                      {loc(member.portfolioLink.label, locale)} <span aria-hidden="true">→</span>
+                    </a>
+                  </p>
+                )}
               </div>
             </article>
           ))}

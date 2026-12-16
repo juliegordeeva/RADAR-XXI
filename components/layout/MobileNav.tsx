@@ -63,11 +63,11 @@ export function MobileNav({
 
   const links = [
     { href: "/", label: dict.nav.home },
-    { href: "/produkty", label: dict.nav.products },
-    { href: "/podhod", label: dict.nav.approach },
-    { href: "/produkty?age=parents", label: dict.redesign.parentLink },
-    { href: "/o-nas", label: dict.nav.about },
     { href: "/dlya-biznesa", label: dict.nav.b2b },
+    { href: "/produkty", label: dict.nav.products },
+    { href: "/universitet", label: dict.nav.university },
+    { href: "/podhod", label: dict.nav.approach },
+    { href: "/o-nas", label: dict.nav.about },
     { href: "/kontakty", label: dict.nav.contacts },
   ];
 

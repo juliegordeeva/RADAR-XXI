@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
+import { BrochureLink } from "@/components/ui/BrochureLink";
 import { EditorialHero } from "@/components/sections/EditorialHero";
 import { BrandArt } from "@/components/ui/BrandArt";
 import { StorySection } from "@/components/sections/StorySection";
@@ -38,6 +39,7 @@ export default async function OfficeDayPage({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
+  const programTeam = officeDay.team[locale];
 
   return (
     <>
@@ -50,6 +52,7 @@ export default async function OfficeDayPage({
       >
         <div>
           <Button href="#zayavka">{loc(officeDay.cta, locale)} →</Button>
+          <BrochureLink program="office-day" locale={locale} />
         </div>
       </EditorialHero>
       <Section alt>
@@ -66,7 +69,7 @@ export default async function OfficeDayPage({
               <BrandArt
                 name={
                   [
-                    "scenes/family-walk",
+                    "scenes/office-day",
                     "scenes/office-day",
                     "age/age-10-12",
                     "age/age-7-9",
@@ -76,14 +79,16 @@ export default async function OfficeDayPage({
             </article>
           ))}
         </div>
+        <h2 className="section-heading mt-12">{loc(officeDay.hrTitle, locale)}</h2>
+        <dl className="mt-8 grid gap-8 md:grid-cols-2">
+          {officeDay.hrFaqs.map((item) => (
+            <div key={item.q.ru} className="border-t border-teal pt-4">
+              <dt className="font-heading text-[20px]">{loc(item.q, locale)}</dt>
+              <dd className="mt-2">{loc(item.a, locale)}</dd>
+            </div>
+          ))}
+        </dl>
       </Section>
-      <StorySection
-        title={loc(officeDay.taskTitle, locale)}
-        image="scenes/family-table"
-      >
-        <p>{loc(officeDay.intro, locale)}</p>
-        <p>{loc(officeDay.task, locale)}</p>
-      </StorySection>
       <StorySection
         title={loc(officeDay.adaptTitle, locale)}
         image="scenes/father-work"
@@ -91,10 +96,14 @@ export default async function OfficeDayPage({
         reverse
       >
         <p>{loc(officeDay.adapt, locale)}</p>
-        <h3>{loc(officeDay.expertTitle, locale)}</h3>
+        <h3>{programTeam.title}</h3>
+        {programTeam.caption && (
+          <p className="font-bold">{programTeam.caption}</p>
+        )}
+        {programTeam.intro && <p>{programTeam.intro}</p>}
         <ul className="space-y-2">
-          {officeDay.teamItems.map((item) => (
-            <li key={item.ru}>{loc(item, locale)}</li>
+          {programTeam.qualifications.map((item) => (
+            <li key={item}>{item}</li>
           ))}
         </ul>
       </StorySection>
@@ -137,9 +146,9 @@ export default async function OfficeDayPage({
       <Section>
         <p className="editorial-label">{dict.style03.formatLabel}</p>
         <ul className="space-y-5 max-w-[70ch]">
-          {officeDay.priceItems.map((item) => (
-            <li key={item.ru} className="border-t border-teal pt-4">
-              {loc(item, locale)}
+          {officeDay.priceItems[locale].map((item) => (
+            <li key={item} className="border-t border-teal pt-4">
+              {item}
             </li>
           ))}
         </ul>

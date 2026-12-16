@@ -1,14 +1,18 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
+import { BrochureLink } from "@/components/ui/BrochureLink";
 import { EditorialHero } from "@/components/sections/EditorialHero";
 import { BrandArt } from "@/components/ui/BrandArt";
 import { Section } from "@/components/ui/Section";
+import { AnchoredDetails } from "@/components/ui/AnchoredDetails";
 import { BusinessForm } from "@/components/forms/BusinessForm";
-import { b2bHub, experienceUrl } from "@/content/b2b";
+import { b2bHub } from "@/content/b2b";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale } from "@/lib/i18n";
 import { loc } from "@/lib/age";
+import { assetPath } from "@/lib/asset";
 import { localePath } from "@/lib/locale-path";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -54,7 +58,7 @@ export default async function BusinessPage({
       </EditorialHero>
       <Section>
         <div className="editorial-programs">
-          {[
+          {([
             {
               title: b2bHub.officeTitle,
               text: b2bHub.officeText,
@@ -63,20 +67,13 @@ export default async function BusinessPage({
               image: "scenes/office-day",
             },
             {
-              title: b2bHub.hikesTitle,
-              text: b2bHub.hikesText,
-              cta: b2bHub.hikesCta,
-              path: "family-hikes",
-              image: "scenes/family-hike",
+              title: b2bHub.sportsTitle,
+              text: b2bHub.sportsText,
+              cta: b2bHub.sportsCta,
+              path: "sportivnye-priklyucheniya",
+              image: "scenes/family-map",
             },
-            {
-              title: b2bHub.diaryTitle,
-              text: b2bHub.diaryText,
-              cta: b2bHub.diaryCta,
-              path: "ezhednevnik",
-              image: "illustrative-products/diary-cover",
-            },
-          ].map((item, i) => (
+          ] as const).map((item, i) => (
             <article
               key={item.path}
               className={`editorial-split editorial-feature ${i === 1 ? "reverse" : ""}`}
@@ -88,29 +85,42 @@ export default async function BusinessPage({
                 <Button href={localePath(locale, `/dlya-biznesa/${item.path}`)}>
                   {loc(item.cta, locale)} →
                 </Button>
+                <BrochureLink program={item.path} locale={locale} />
               </div>
               <figure>
                 <BrandArt name={item.image} />
-                {i === 2 && (
-                  <figcaption className="illustration-caption">
-                    {dict.style03.diaryCaption}
-                  </figcaption>
-                )}
               </figure>
             </article>
           ))}
         </div>
+        <div className="mt-12">
+          <p className="editorial-label">{loc(b2bHub.otherOffers, locale)}</p>
+          <div className="mt-4 flex flex-wrap gap-6">
+            <Link
+              className="text-link"
+              href={localePath(locale, "/dlya-biznesa/family-hikes")}
+            >
+              {locale === "ru" ? "Семейные походы" : "Family hikes"} →
+            </Link>
+            <Link
+              className="text-link"
+              href={localePath(locale, "/dlya-biznesa/ezhednevnik")}
+            >
+              {locale === "ru" ? "Корпоративный ежедневник" : "Corporate diary"} →
+            </Link>
+          </div>
+        </div>
         <p className="mt-10 max-w-[65ch] material-summary">
           {loc(b2bHub.boundary, locale)}{" "}
-          <a
-            href={experienceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-link"
-          >
-            RADAR Experience ↗
-          </a>
         </p>
+      </Section>
+      <Section>
+        <Link
+          className="text-link"
+          href={localePath(locale, "/universitet?from=office-day")}
+        >
+          {dict.journey.corporateLink}
+        </Link>
       </Section>
       <Section id="zayavka" alt>
         <div className="editorial-split items-start">
@@ -120,6 +130,41 @@ export default async function BusinessPage({
             <p>{dict.redesign.preparedNote}</p>
           </div>
           <BusinessForm locale={locale} dict={dict} variant="general" />
+        </div>
+        <div className="mt-10 max-w-[36rem]">
+          <AnchoredDetails
+            anchor="qr"
+            title={loc(b2bHub.qrTitle, locale)}
+          >
+            <div className="mt-6 space-y-4">
+              <div className="max-w-[min(100%,22rem)] bg-white p-4">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={assetPath("/qr/RADAR_KIDS_QR.svg")}
+                  alt={loc(b2bHub.qrTitle, locale)}
+                  width={820}
+                  height={820}
+                  className="aspect-square w-full"
+                />
+              </div>
+              <p>
+                <Link
+                  href={localePath(locale, "/dlya-biznesa")}
+                  className="text-link"
+                >
+                  {loc(b2bHub.qrPrograms, locale)} →
+                </Link>
+              </p>
+              <p>
+                <a
+                  href={assetPath("/events/RADAR_KIDS_Vizitka.html")}
+                  className="text-link"
+                >
+                  {loc(b2bHub.qrCard, locale)} →
+                </a>
+              </p>
+            </div>
+          </AnchoredDetails>
         </div>
       </Section>
     </>

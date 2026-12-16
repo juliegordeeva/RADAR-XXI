@@ -1,3 +1,4 @@
+import { purchaseFor } from "@/content/purchases";
 import type { Product } from "@/content/types";
 import type { Dictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
@@ -6,16 +7,19 @@ import { localePath } from "@/lib/locale-path";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
+import { SkillTag } from "@/components/ui/SkillTag";
 import { ProductArtwork } from "@/components/ui/ProductArtwork";
 
 export function ProductCard({
   product,
   locale,
   dict,
+  compact = false,
 }: {
   product: Product;
   locale: Locale;
   dict: Dictionary;
+  compact?: boolean;
 }) {
   const t = dict.redesign;
   const safety = product.slug === "kartochki-bezopasnosti";
@@ -32,29 +36,38 @@ export function ProductCard({
             : product.kind === "diary"
               ? t.viewDiary
               : t.viewProduct;
-  const price = product.comingSoon
-    ? dict.catalog.comingSoon
-    : product.price === null
-      ? dict.catalog.priceAsk
-      : dict.catalog.priceFrom.replace("{price}", String(product.price));
+  const sale = purchaseFor(product);
+  const waiting = !sale.active && product.availability === "waitlist";
+  const price = sale.active
+    ? `${sale.setup!.price} ₽ · PDF`
+    : waiting
+      ? t.formatNote
+      : dict.catalog.calendarPrice;
   return (
-    <Card as="article" className="product-card flex flex-col gap-4 p-5 md:p-6">
+    <Card
+      as="article"
+      className={`product-card flex flex-col gap-4 p-5 md:p-6 ${compact ? "compact-product-card" : ""}`}
+    >
       <div className="product-thumb">
-        <ProductArtwork product={product} dict={dict} />
+        <ProductArtwork product={product} dict={dict} locale={locale} />
       </div>
       <div className="flex flex-wrap gap-2">
         {safety ? (
           <span className="rounded-full bg-yellow px-3 py-2 material-summary font-bold">
             {t.safetyAge}
           </span>
+        ) : product.ageLabel ? (
+          <span className="rounded-full bg-sky px-3 py-2 material-summary">
+            {loc(product.ageLabel, locale)}
+          </span>
         ) : (
           product.ageGroups.map((age) => (
             <Badge key={age} age={age} locale={locale} />
           ))
         )}
-        {product.comingSoon && (
+        {waiting && (
           <span className="rounded-full bg-sky px-3 py-2 material-summary">
-            {dict.catalog.comingSoon}
+            {dict.catalog.waitlist}
           </span>
         )}
       </div>
@@ -62,11 +75,20 @@ export function ProductCard({
       <p className="text-text-muted text-[16px] leading-6">
         {safety ? t.safetyDescription : loc(product.tagline, locale)}
       </p>
+      <div className="flex flex-wrap gap-2">
+        {product.ageGroups.includes("parents") ? (
+          <span>{dict.journey.parentBadge}</span>
+        ) : (
+          product.skills
+            .slice(0, 3)
+            .map((key) => <SkillTag key={key} skillKey={key} locale={locale} />)
+        )}
+      </div>
       <div className="mt-auto pt-2 space-y-3">
         <p className="material-summary text-text-muted">
-          {safety ? t.safetyFormat : loc(product.format, locale)}
+          {loc(product.format, locale)}
         </p>
-        <p className="font-bold text-[16px]">{price}</p>
+        {!waiting && <p className="font-bold text-[16px]">{price}</p>}
         {!product.comingSoon && (
           <Button
             href={localePath(locale, `/produkty/${product.slug}`)}
