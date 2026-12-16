@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
+import { BrochureLink } from "@/components/ui/BrochureLink";
 import { EditorialHero } from "@/components/sections/EditorialHero";
 import { BrandArt } from "@/components/ui/BrandArt";
 import { Section } from "@/components/ui/Section";
@@ -57,7 +58,7 @@ export default async function BusinessPage({
       </EditorialHero>
       <Section>
         <div className="editorial-programs">
-          {[
+          {([
             {
               title: b2bHub.officeTitle,
               text: b2bHub.officeText,
@@ -72,7 +73,7 @@ export default async function BusinessPage({
               path: "sportivnye-priklyucheniya",
               image: "scenes/family-map",
             },
-          ].map((item, i) => (
+          ] as const).map((item, i) => (
             <article
               key={item.path}
               className={`editorial-split editorial-feature ${i === 1 ? "reverse" : ""}`}
@@ -84,6 +85,7 @@ export default async function BusinessPage({
                 <Button href={localePath(locale, `/dlya-biznesa/${item.path}`)}>
                   {loc(item.cta, locale)} →
                 </Button>
+                <BrochureLink program={item.path} locale={locale} />
               </div>
               <figure>
                 <BrandArt name={item.image} />

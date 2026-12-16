@@ -8,6 +8,7 @@ import { EditorialHero } from "@/components/sections/EditorialHero";
 import { Section } from "@/components/ui/Section";
 import { BusinessForm } from "@/components/forms/BusinessForm";
 import { Button } from "@/components/ui/Button";
+import { BrochureLink } from "@/components/ui/BrochureLink";
 import { officeDay, sportsDay } from "@/content/b2b";
 
 export const dynamic = "force-static";
@@ -55,6 +56,7 @@ export default async function SportsPage({
         <Button href="#zayavka">
           {loc(sportsDay.formTitle, locale)} →
         </Button>
+        <BrochureLink program="sportivnye-priklyucheniya" locale={locale} />
       </EditorialHero>
       <Section alt>
         <h2 className="section-heading">{loc(sportsDay.howTitle, locale)}</h2>

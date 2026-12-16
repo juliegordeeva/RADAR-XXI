@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
+import { BrochureLink } from "@/components/ui/BrochureLink";
 import { EditorialHero } from "@/components/sections/EditorialHero";
 import { BrandArt } from "@/components/ui/BrandArt";
 import { StorySection } from "@/components/sections/StorySection";
@@ -51,6 +52,7 @@ export default async function OfficeDayPage({
       >
         <div>
           <Button href="#zayavka">{loc(officeDay.cta, locale)} →</Button>
+          <BrochureLink program="office-day" locale={locale} />
         </div>
       </EditorialHero>
       <Section alt>
